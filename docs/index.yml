@@ -1,0 +1,16 @@
+- id: sceneRegexReplace
+  name: Scene Regex Replace
+  metadata:
+    description: "Apply a regular expression find/replace to selected fields of the scenes loaded on the current Scenes page (with preview)."
+  version: 0.2.0
+  date: 2026-12-09 20:31:33
+  path: sceneRegexReplace.zip
+  sha256: 0794a4ed4f7ad404525e7a11c2e9da236819442307475a74b7906dad8e8eec90
+- id: sceneFilenameMapper
+  name: Scene Filename Mapper
+  metadata:
+    description: "Match a regular expression against scene filenames and map the captured text (optionally post-processed by a second regex) to scene metadata fields or custom fields, with preview."
+  version: 0.2.0
+  date: 2026-12-09 20:31:33
+  path: sceneFilenameMapper.zip
+  sha256: bff35f803408604bf05ad7de05ed39283e90400901c6fba9f52f0c52c1b9a073
