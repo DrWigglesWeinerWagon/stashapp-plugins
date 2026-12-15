@@ -2,31 +2,39 @@
   name: Scene Regex Replace
   metadata:
     description: "Apply a regular expression find/replace to selected fields of the scenes loaded on the current Scenes page (with preview)."
-  version: 0.2.0
-  date: 2026-12-09 20:31:33
+  version: 0.2.1
+  date: 2026-12-15 03:56:49
   path: sceneRegexReplace.zip
-  sha256: 0794a4ed4f7ad404525e7a11c2e9da236819442307475a74b7906dad8e8eec90
+  sha256: 2128a03e1e5b5ef2c511490f01c44762e859fa4bc64fb80b1e29cdb016c7a69e
 - id: sceneFilenameMapper
   name: Scene Filename Mapper
   metadata:
     description: "Match a regular expression against scene filenames and map the captured text (optionally post-processed by a second regex) to scene metadata fields or custom fields, with preview."
-  version: 0.2.0
-  date: 2026-12-09 20:31:33
+  version: 0.2.1
+  date: 2026-12-15 03:56:49
   path: sceneFilenameMapper.zip
-  sha256: bff35f803408604bf05ad7de05ed39283e90400901c6fba9f52f0c52c1b9a073
+  sha256: 38c84fae01104ce467ed71851010351de112fa35572a9210221560fad88b4c69
 - id: galleryFilenameMapper
   name: Gallery Filename Mapper
   metadata:
     description: "Match a regular expression against gallery filenames or folder names and map the captured text (optionally post-processed by a second regex) to gallery metadata fields or custom fields, with preview."
-  version: 0.1.0
-  date: 2026-12-10 01:23:36
+  version: 0.1.1
+  date: 2026-12-15 03:56:49
   path: galleryFilenameMapper.zip
-  sha256: 3b611899b3336fbf92cb7020d905aa41d928d9c0826e07e15212dc39a4b9b364
+  sha256: 354a0f8b040eb54f226f59ea0d1d578286435355ed744859783aeca3488789c4
 - id: imageFilenameMapper
   name: Image Filename Mapper
   metadata:
     description: "Match a regular expression against image filenames and map the captured text (optionally post-processed by a second regex) to image metadata fields or custom fields, with preview."
-  version: 0.1.0
-  date: 2026-12-10 02:10:24
+  version: 0.1.1
+  date: 2026-12-15 03:56:49
   path: imageFilenameMapper.zip
-  sha256: c72c8e784634f4af60ac3177128c4f97bbf791f1b42086b821e02dd2ab19f6e0
+  sha256: 39e1863a826431a088b7d99adce5d8f22a9d03349c77d0f01699766d412a4c23
+- id: imageListView
+  name: Image List View
+  metadata:
+    description: "Adds a List view to the Images page. Shows the loaded images as a sortable table with thumbnails and choosable columns, and keeps Stash's own selection and bulk actions working."
+  version: 0.1.1
+  date: 2026-12-15 03:56:49
+  path: imageListView.zip
+  sha256: 896e35ee19584f464518bfae99cf2ec3595937c808eb83f0e79b2f2907cf3117
