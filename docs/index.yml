@@ -38,3 +38,11 @@
   date: 2026-12-15 03:56:49
   path: imageListView.zip
   sha256: 896e35ee19584f464518bfae99cf2ec3595937c808eb83f0e79b2f2907cf3117
+- id: performerQuickScrape
+  name: Performer Quick Scrape
+  metadata:
+    description: "Adds a button to the Performer page that searches your configured stash-boxes (StashDB, ThePornDB, JAVStash) and lets you review and merge the scraped metadata into the performer before anything is saved."
+  version: 0.4.0
+  date: 2026-12-16 00:20:14
+  path: performerQuickScrape.zip
+  sha256: 8792cba00ff853e90455169ff69e9de6403a378fb0f8003c21407cb310204550
